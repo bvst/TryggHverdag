@@ -48,16 +48,16 @@
     "smoke": "node scripts/smoke.mjs"
   },
   "devDependencies": {
-    "@stryker-mutator/core": "^10.0.0",
+    "@stryker-mutator/core": "^10.1.1",
     "@trygghverdag/config": "workspace:*",
-    "@vitest/coverage-v8": "^5.0.1",
-    "dependency-cruiser": "^18.4.0",
-    "eslint": "^10.11.0",
-    "prettier": "^3.9.8",
-    "turbo": "^2.11.2",
+    "@vitest/coverage-v8": "^5.1.2",
+    "dependency-cruiser": "^18.9.0",
+    "eslint": "^10.16.0",
+    "prettier": "^3.10.2",
+    "turbo": "^2.11.13",
     "typescript": "catalog:",
-    "vite": "^8.3.3",
-    "vitest": "^5.0.1"
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
   },
   "pnpm": {
     "packageExtensions": {
