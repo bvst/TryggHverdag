@@ -15,14 +15,14 @@
   "devDependencies": {
     "@trygghverdag/config": "workspace:*",
     "@types/node": "catalog:",
-    "fast-check": "^4.10.2",
+    "fast-check": "^4.11.0",
     "typescript": "catalog:",
     "vitest": "catalog:"
   },
   "dependencies": {
-    "@orpc/contract": "^1.15.3",
-    "@orpc/openapi": "^1.15.3",
-    "@orpc/zod": "^1.15.3",
+    "@orpc/contract": "^1.17.3",
+    "@orpc/openapi": "^1.17.3",
+    "@orpc/zod": "^1.17.3",
     "zod": "catalog:"
   }
 }
