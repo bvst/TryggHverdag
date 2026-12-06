@@ -47,7 +47,7 @@ jobs:
       # Nothing here installs the repository's dependencies: the deploy and the
       # smoke test use only Node's own modules, and Clever Cloud's command-line
       # tool is a self-contained binary checked by hash (scripts/lib/clever-tools.mjs).
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with: { node-version-file: .nvmrc }
       - name: Deploy
         env:
