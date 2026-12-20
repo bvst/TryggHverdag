@@ -20,9 +20,9 @@
     "vitest": "catalog:"
   },
   "dependencies": {
-    "@orpc/contract": "^1.15.3",
-    "@orpc/openapi": "^1.15.3",
-    "@orpc/zod": "^1.15.3",
+    "@orpc/contract": "^1.17.4",
+    "@orpc/openapi": "^1.17.4",
+    "@orpc/zod": "^1.17.4",
     "zod": "catalog:"
   }
 }
